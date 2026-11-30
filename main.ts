@@ -23,6 +23,10 @@
 // oldest SQL gag), #6 (centering a div is the oldest CSS gag), #7 (Rust
 // borrow-checker/error-message angles already appear among this bout's
 // entries), #8 (== coercion is the oldest JavaScript gag).
+// Joke mechanism: the lawyer metaphor sets up a contract — types as
+// binding promises — then `any` breaks it in the last clause. The roast
+// works because every TypeScript user has watched a strict type system
+// quietly surrender to a single escape hatch.
 // Originality check 2026-11-30 ~21:40 +07: 9 entries on the board; visible
 // titles show Go date-format, Go `if err != nil`, Go goroutine-leak, Rust
 // borrow-checker and Java factory-bean angles already taken — none is a
